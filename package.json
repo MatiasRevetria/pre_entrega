@@ -1,0 +1,14 @@
+{
+  "name": "pre_entrega",
+  "version": "1.0.0",
+  "main": "pre_entrega_MAR.js",
+  "type":"module",
+  "scripts": {
+    "start": "node pre_entrega_MAR.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
